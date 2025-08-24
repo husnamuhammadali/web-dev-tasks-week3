@@ -1,0 +1,111 @@
+ {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+ }
+ 
+ html {
+     scroll-behavior: smooth;
+ }
+ 
+ body {
+     font-family: Arial, Helvetica, sans-serif;
+     background: rgb(250, 250, 250);
+     color: black;
+     line-height: 1.6;
+     padding: 20px;
+ }
+ 
+ .nav-bar {
+     font-size: 1.7rem;
+     color: black;
+     font-weight: 600;
+     display: flex;
+     gap: 1.5rem;
+     margin: 40px 0;
+     align-items: center;
+ }
+ 
+ .button {
+     color: white;
+     font-size: 30px;
+     font: bold;
+     background-color: rgb(232, 62, 136);
+     width: 150px;
+     height: 50px;
+     border: 2px solid;
+     border-color: rgb(247, 5, 130);
+     border-radius: 13px;
+     box-shadow: 0 0 35px rgb(255, 0, 111);
+ }
+ 
+ #nav-a {
+     font-size: 25px;
+     margin-left: auto;
+     color: black;
+     font-weight: 200;
+     display: flex;
+     gap: 1.5rem;
+     align-items: center;
+ }
+ 
+ #nav-a a {
+     text-decoration: none;
+     color: black;
+     display: flex;
+     align-items: center;
+ }
+ 
+ #nav-a a:hover {
+     color: rgb(232, 62, 136);
+ }
+ 
+ .numbers {
+     color: rgb(232, 62, 136);
+     font-size: 20px;
+ }
+ 
+ .main {
+     max-width: 1000px;
+     margin: auto;
+     display: grid;
+     grid-template-columns: 1fr;
+     gap: 40px;
+     align-items: start;
+ }
+ 
+ .main-txt h2 {
+     font-size: 2rem;
+     margin-bottom: 10px;
+     color: rgb(232, 62, 136);
+ }
+ 
+ .main-txt p {
+     margin-bottom: 1rem;
+ }
+ 
+ .main-headings {
+     margin-top: 20px;
+ }
+ 
+ .main-headings h3 {
+     font-size: 1.5rem;
+     margin-bottom: 8px;
+     color: rgb(232, 62, 136);
+ }
+ 
+ .main-headings ul {
+     list-style-type: disc;
+     padding-left: 20px;
+ }
+ 
+ .main-headings li {
+     margin-bottom: 6px;
+     font-size: 1rem;
+ }
+ 
+ .video {
+     height: 80px;
+     width: 80px;
+     margin-left: 40%;
+ }
